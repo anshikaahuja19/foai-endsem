@@ -1,0 +1,13 @@
+/* App-level styles - design system is in index.css */
+* { box-sizing: border-box; }
+
+/* Responsive grid tweaks */
+@media (max-width: 900px) {
+  .iss-grid { grid-template-columns: 1fr !important; }
+}
+
+@media (max-width: 640px) {
+  main { padding: 16px !important; }
+  header { padding: 0 16px !important; }
+  nav { display: none !important; }
+}
